@@ -7,16 +7,36 @@
         ]
       },
       "locked": {
-        "lastModified": 1795748630,
-        "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
+        "lastModified": 1795827905,
+        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
+        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "nixdatifier": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795588807,
+        "narHash": "sha256-3Wyl02hgqH3yob2ylpAJ7u0l5UPzuMKpuA9cn7qwwvc=",
+        "owner": "Muddyblack",
+        "repo": "nixdatifier",
+        "rev": "4dd983a89071d0c6435abc6af3a554f99424bab8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Muddyblack",
+        "repo": "nixdatifier",
         "type": "github"
       }
     },
@@ -39,26 +59,6 @@
         "type": "github"
       }
     },
-    "nixos-update-notifier": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795675373,
-        "narHash": "sha256-Fyi8rSGSGNuWumPUQiglHD48sp84YCYrzaLBjkOH3Hs=",
-        "owner": "stuckj",
-        "repo": "nixos-update-notifier",
-        "rev": "8a9782db78edc0b1490a3ce7dace1110850b0aa1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "stuckj",
-        "repo": "nixos-update-notifier",
-        "type": "github"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1789546076,
@@ -74,11 +74,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "github"
       },
       "original": {
@@ -90,11 +90,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795546490,
+        "narHash": "sha256-fD1nLSQM8tFob51/thCOr49JIAIjoqybAY27/+hwZQI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "58d0d3e9d527ca7263be6a45d1f86eacdc700dab",
         "type": "github"
       },
       "original": {
@@ -107,8 +107,8 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "nixdatifier": "nixdatifier",
         "nixos-hardware": "nixos-hardware",
-        "nixos-update-notifier": "nixos-update-notifier",
         "nixpkgs": "nixpkgs_2",
         "twintail-nix": "twintail-nix"
       }
@@ -119,11 +119,11 @@
         "twintail_x86_64": "twintail_x86_64"
       },
       "locked": {
-        "lastModified": 1795600524,
-        "narHash": "sha256-Mnm2Nhawt1jsUfpSpfDn1gbEYxkV78clUfVSVCWstac=",
+        "lastModified": 1795865818,
+        "narHash": "sha256-vi65PE16MzNNxCjcP+myBQlnwhO831GwNoQVzEee3cE=",
         "owner": "madebycli",
         "repo": "twintail-nix",
-        "rev": "81d3c144bb673afecb9c08c906808137ee06d9d0",
+        "rev": "1629c21350d072762ee39cdef59f4caef3ff1bc9",
         "type": "github"
       },
       "original": {

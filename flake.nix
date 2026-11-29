@@ -14,10 +14,6 @@
 
     # Módulos y utilidades externas
     twintail-nix.url = "github:madebycli/twintail-nix";
-    nixos-update-notifier = {
-      url = "github:stuckj/nixos-update-notifier";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs = { self, nixpkgs, nixos-hardware, home-manager, twintail-nix, ... } @ inputs: {
