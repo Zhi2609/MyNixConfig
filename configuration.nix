@@ -211,5 +211,25 @@
     };
   };
 
+  # =========================================
+  # AUTOMATIZACIÓN OBSIDIAN EPUBS
+  # =========================================
+  systemd.user.services.epub-sync = {
+    description = "Sincroniza EPUBs con Obsidian";
+    serviceConfig = {
+      Type = "oneshot";
+      ExecStart = ''${pkgs.python3}/bin/python3 "%h/Documentos/Proyectos/Sync Epubs/sync_epubs.py"'';
+    };
+  };
+
+  systemd.user.timers.epub-sync = {
+    description = "Sincroniza EPUBs cada 1 hora";
+    wantedBy = [ "timers.target" ];
+    timerConfig = {
+      OnBootSec = "2min";
+      OnUnitActiveSec = "1h";
+    };
+  };
+
   system.stateVersion = "26.05";
 }

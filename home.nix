@@ -139,7 +139,6 @@
   # USER PACKAGES
   # =========================================
   home.packages = with pkgs; [
-    affine
     appimage-run
     bat
     bazaar
@@ -154,14 +153,11 @@
     flutter
     fzf
     gearlever
-    heroic
     hydralauncher
     krename
     krita
     lazygit
     libreoffice
-    lutris
-    masterpdfeditor
     nixfmt
     nodejs
     onlyoffice-desktopeditors
@@ -178,6 +174,7 @@
     qbittorrent
     rclone
     sigil
+    obsidian
     telegram-desktop
     tldr
     upscayl
