@@ -214,7 +214,7 @@
   # =========================================
   # AUTOMATIZACIÓN OBSIDIAN EPUBS
   # =========================================
-  systemd.user.services.epub-sync = {
+  /* systemd.user.services.epub-sync = {
     description = "Sincroniza EPUBs con Obsidian";
     serviceConfig = {
       Type = "oneshot";
@@ -229,7 +229,7 @@
       OnBootSec = "2min";
       OnUnitActiveSec = "1h";
     };
-  };
+  }; */
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

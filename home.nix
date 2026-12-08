@@ -153,6 +153,7 @@
     flutter
     fzf
     gearlever
+    (pkgs.callPackage ./heronite.nix { })
     hydralauncher
     krename
     krita
@@ -200,5 +201,5 @@
   # =========================================
   # STATE VERSION
   # =========================================
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }

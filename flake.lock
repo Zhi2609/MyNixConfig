@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796442876,
-        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
@@ -25,11 +25,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796139414,
-        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       },
       "original": {
@@ -98,11 +98,11 @@
         "twintail_x86_64": "twintail_x86_64"
       },
       "locked": {
-        "lastModified": 1796263149,
-        "narHash": "sha256-4Hf170pVQSQWmVluOWWVYUytitCtDIh7wKkZJrwS4Dc=",
+        "lastModified": 1796637342,
+        "narHash": "sha256-XTU3viEkOyEe8az76wUaUdazghT7dDCC4PKtg5r+wRU=",
         "owner": "madebycli",
         "repo": "twintail-nix",
-        "rev": "9edf91d4eeece6564607053b43be3def0935a1d0",
+        "rev": "7ef3e7003f574e749d8101ad00ea8ba2f1540482",
         "type": "github"
       },
       "original": {
@@ -114,13 +114,13 @@
     "twintail_x86_64": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-LRw9oAMRyfHxmJNwouhWldc9Jh0OdSFUW6J6IXuOPLs=",
+        "narHash": "sha256-TAMpFG3lcshsNM1LquD/Q10yh4cwIoD7R/tHgFWsaqA=",
         "type": "file",
-        "url": "https://github.com/TwintailTeam/TwintailLauncher/releases/download/ttl-v2.5.4/twintaillauncher_2.5.4_amd64.deb"
+        "url": "https://github.com/TwintailTeam/TwintailLauncher/releases/download/ttl-v2.5.5/twintaillauncher_2.5.5_amd64.deb"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/TwintailTeam/TwintailLauncher/releases/download/ttl-v2.5.4/twintaillauncher_2.5.4_amd64.deb"
+        "url": "https://github.com/TwintailTeam/TwintailLauncher/releases/download/ttl-v2.5.5/twintaillauncher_2.5.5_amd64.deb"
       }
     }
   },
