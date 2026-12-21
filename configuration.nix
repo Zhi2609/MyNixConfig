@@ -29,6 +29,7 @@
       "splash"
       "udev.log_priority=3"
       "rd.systemd.show_status=auto"
+      "mem_sleep_default=deep"
     ];
     kernel.sysctl = {
       "vm.swappiness" = 10;
@@ -40,7 +41,7 @@
       efi.canTouchEfiVariables = true;
       timeout = 3;
     };
-    kernelPackages = pkgs.linuxPackages_latest;
+    kernelPackages = pkgs.linuxPackages_cachyos;
   };
 
   zramSwap = {
@@ -126,7 +127,7 @@
     glib
     lm_sensors
     ncdu
-    nvtopPackages.full
+    nvtop
     p7zip
     pciutils
     powertop
@@ -196,7 +197,6 @@
         ${pkgs.rclone}/bin/rclone sync "$HOME/Documentos/Universidad" gdrive:Mis_Respaldos/Universidad
         ${pkgs.rclone}/bin/rclone sync "$HOME/Imágenes/Fondos de Pantalla" gdrive:Mis_Respaldos/Fondos
         ${pkgs.rclone}/bin/rclone sync "$HOME/Imágenes/Celular" gdrive:Mis_Respaldos/Celular
-        ${pkgs.rclone}/bin/rclone sync "$HOME/Imágenes/Steam Grid" gdrive:Mis_Respaldos/Steam_Grid
       ''}";
     };
   };

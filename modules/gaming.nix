@@ -30,4 +30,8 @@
     enable = true;
     config.default_sched = "scx_bpfland";
   };
+
+  environment.systemPackages = [
+    pkgs.umu-launcher
+  ];
 }

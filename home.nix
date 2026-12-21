@@ -142,14 +142,13 @@
     appimage-run
     bat
     bazaar
-    (brave.override {
+    (brave-origin.override {
       commandLineArgs = "--password-store=kwallet6";
     })
     dbeaver-bin
     eza
     fd
     flameshot
-    floorp-bin
     flutter
     fzf
     gearlever

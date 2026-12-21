@@ -13,10 +13,18 @@
     };
 
     # Módulos y utilidades externas
-    twintail-nix.url = "github:madebycli/twintail-nix";
+    chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
+    twintail-nix = {
+      url = "github:madebycli/twintail-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nix-craftapps = {
+      url = "github:olafkfreund/nix-craftapps";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, nixos-hardware, home-manager, twintail-nix, ... } @ inputs: {
+  outputs = { self, nixpkgs, nixos-hardware, home-manager, chaotic, twintail-nix, nix-craftapps, ... } @ inputs: {
     nixosConfigurations.Suisei = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
@@ -32,9 +40,24 @@
         nixos-hardware.nixosModules.common-pc-laptop-ssd
 
         # --- Módulos externos ---
+        chaotic.nixosModules.default
+
         twintail-nix.nixosModules.default
         {
           programs.twintaillauncher.enable = true;
+        }
+
+        nix-craftapps.nixosModules.default
+        {
+          programs.craftapps = {
+            enable = true;
+            apps = {
+              deckcraft.enable = true;
+              gridcraft.enable = true;
+              pdfcraft.enable = true;
+              wordcraft.enable = true;
+            };
+          };
         }
 
         # --- Home Manager ---

@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   # Aceleración de hardware y soporte 32-bit (Wine/Steam)
@@ -50,4 +50,15 @@
       exec "$@"
     '')
   ];
+
+  # Workaround: nvidia-sleep.sh en 620.85.02 trae #!/bin/bash sin parchar y /bin/bash no existe en NixOS
+  systemd.services =
+    let
+      nvidiaSleep = "${pkgs.bash}/bin/bash ${config.hardware.nvidia.package}/bin/nvidia-sleep.sh";
+    in
+    {
+      nvidia-suspend.serviceConfig.ExecStart = lib.mkForce "${nvidiaSleep} suspend";
+      nvidia-resume.serviceConfig.ExecStart = lib.mkForce "${nvidiaSleep} resume";
+      nvidia-hibernate.serviceConfig.ExecStart = lib.mkForce "${nvidiaSleep} hibernate";
+    };
 }
